@@ -114,10 +114,10 @@ Ao executar a classe `Main`, o sistema realiza automaticamente a carga inicial (
 
 ## 7. Entrega, Contribuições e Material da Apresentação
 
-* **Diagrama UML:** disponível na pasta de documentação/imagens do repositório (`diagrama-uml.png`).
+* **Diagrama UML:** disponível na pasta de documentação/imagens do repositório (`Diagrama UML - AutoPosto.png`).
 
 * **Contribuição Kevin:** definição do escopo e das regras de negócio, modelagem das entidades e relacionamentos (Diagrama UML), implementação da lógica principal de vendas, controle de estoque, validadores na `CentralVendas`, estruturação dos testes na `Main` e elaboração do `README.md`.
 
 * **Contribuição Emanuel:** apoio na definição das regras de negócio, implementação das classes de domínio (hierarquia de combustíveis, tributação, clientes, frentistas, tanques e bombas), revisão das validações de atendimento e elaboração do material de apresentação.
 
-* **Material da apresentação:** PDF disponíveis no repositório (`apresentacao-autoposto.pdf`) e demonstração prática do sistema em execução no IntelliJ IDEA.
+* **Material da apresentação:** PDF disponíveis no repositório (`Apresentação Auto Posto Ipiranga.pdf`) e demonstração prática do sistema em execução no IntelliJ IDEA.
