@@ -120,4 +120,4 @@ Ao executar a classe `Main`, o sistema realiza automaticamente a carga inicial (
 
 * **Contribuição Emanuel:** apoio na definição das regras de negócio, implementação das classes de domínio (hierarquia de combustíveis, tributação, clientes, frentistas, tanques e bombas), revisão das validações de atendimento e elaboração do material de apresentação.
 
-* **Material da apresentação:** slides/roteiro em PDF disponíveis no repositório (`apresentacao-autoposto.pdf`) e demonstração prática do sistema em execução no IntelliJ IDEA.
+* **Material da apresentação:** PDF disponíveis no repositório (`apresentacao-autoposto.pdf`) e demonstração prática do sistema em execução no IntelliJ IDEA.
